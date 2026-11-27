@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magesh Venkat | Personal Portfolio</title>
+    <meta name="description" content="Personal portfolio of Magesh Venkat, a passionate Web Developer and B.Tech AI & DS student. Explore projects, skills, and experience.">
+    <!-- Google Fonts: Outfit (headings) and Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor (Subtle design touch) -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="logo">
+            <a href="#home">MAGESH<span>.</span></a>
+        </div>
+        <!-- Menu Toggler -->
+        <button class="toggler-menu" id="menuToggle" aria-label="Toggle Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <!-- Side Menu Drawer Overlay -->
+    <nav class="side-menu" id="sideMenu">
+        <div class="menu-header">
+            <div class="logo">MAGESH<span>.</span></div>
+        </div>
+        <ul class="menu-links">
+            <li><a href="#home" class="menu-link active">Home</a></li>
+            <li><a href="#services" class="menu-link">Services</a></li>
+            <li><a href="#process" class="menu-link">Process</a></li>
+            <li><a href="#projects" class="menu-link">Projects</a></li>
+            <li><a href="#about" class="menu-link">About</a></li>
+            <li><a href="#contact" class="menu-link">Contact</a></li>
+        </ul>
+        <div class="menu-footer">
+            <div class="social-links">
+                <a href="https://linkedin.com/in/magesh-venkat" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/in/magesh-venkat" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:mageshvenkat333@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Magesh. All Rights Reserved.</p>
+        </div>
+    </nav>
+    <div class="menu-backdrop" id="menuBackdrop"></div>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">WELCOME TO MY PORTFOLIO</span>
+                    <h1 class="hero-title">Magesh Venkat</h1>
+                    <h2 class="hero-typing">
+                        I'm a <span class="typed-text"></span><span class="typed-cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-desc">
+                        B.Tech Artificial Intelligence & Data Science student and Web Developer. I build responsive, user-friendly web applications that blend modern design with robust logic.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="#about" class="btn btn-outline">About Me</a>
+                    </div>
+                </div>
+
+                <!-- Metrics Grid -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <span class="metric-num">8.8</span>
+                        <span class="metric-label">CGPA in AI & DS</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-num">2+</span>
+                        <span class="metric-label">Key Projects Done</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-num">3+</span>
+                        <span class="metric-label">Industry Certifications</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">SERVICES</span>
+                    <h2 class="section-title">What I Do</h2>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Building high-performance, responsive websites and web applications using modern semantic HTML, CSS, JavaScript, and frameworks. Focused on clean code and pixel-perfect layouts.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>Designing user-centric layouts, wireframes, and high-fidelity interactive prototypes in Figma. Emphasizing clear visual hierarchy, ease of navigation, and accessibility standards.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h3>AI & Data Science</h3>
+                        <p>Leveraging artificial intelligence principles and data science methodologies. Skilled in structured query language (SQL), Python programming, and analytical database management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="process-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">WORKFLOW</span>
+                    <h2 class="section-title">My Working Process</h2>
+                </div>
+                <div class="process-grid">
+                    <!-- Process Step 1 -->
+                    <div class="process-card">
+                        <div class="process-num-bg">01</div>
+                        <div class="process-card-content">
+                            <h3>Concept</h3>
+                            <p>Analyzing project requirements, defining objectives, researching competitors, and mapping user flows to build a strong strategic blueprint.</p>
+                        </div>
+                    </div>
+                    <!-- Process Step 2 -->
+                    <div class="process-card">
+                        <div class="process-num-bg">02</div>
+                        <div class="process-card-content">
+                            <h3>Design</h3>
+                            <p>Creating custom mood boards, layout wireframes, color palettes, and prototyping screens in Figma to validate usability before development.</p>
+                        </div>
+                    </div>
+                    <!-- Process Step 3 -->
+                    <div class="process-card">
+                        <div class="process-num-bg">03</div>
+                        <div class="process-card-content">
+                            <h3>Development</h3>
+                            <p>Writing structured, highly optimized semantic code. Testing responsiveness across all devices, ensuring robust code quality and fast load speeds.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">PORTFOLIO</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-info">
+                            <span class="project-tag">Figma & UI Design</span>
+                            <h3>Driving School Management System UI</h3>
+                            <p>Designed a comprehensive, web-based UI for managing driving school operations. Created responsive wireframes and high-fidelity interactive prototypes in Figma, prioritizing intuitive flow and accessibility.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/in/magesh-venkat" target="_blank" class="project-btn">Case Study <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-info">
+                            <span class="project-tag">Web Development</span>
+                            <h3>Personal Portfolio Website</h3>
+                            <p>Designed and developed a highly optimized, fully responsive web portfolio showcase. Built with custom interactive transitions, dynamic typography, and optimized asset delivery for elite speed.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/in/magesh-venkat" target="_blank" class="project-btn">View Code <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- About Text Content -->
+                    <div class="about-content">
+                        <span class="section-subtitle">ABOUT ME</span>
+                        <h2 class="section-title">Design & code that make a lasting impression.</h2>
+                        <p class="about-bio">
+                            I am a final-year B.Tech student specializing in Artificial Intelligence and Data Science at Dhanalakshmi Srinivasan College of Engineering, Coimbatore, Tamil Nadu. My passion lies in combining analytical thinking with creative web development to build clean, modern, and accessible digital solutions.
+                        </p>
+                        <p class="about-bio">
+                            During my Web Developer internship at IDA Creations, Chennai (July 2025), I collaborated with teams to write responsive layouts, enhance accessibility, and optimize website performance.
+                        </p>
+                        
+                        <!-- Skill Pillars -->
+                        <div class="skills-container">
+                            <h3 class="skills-title">Technical Expertise</h3>
+                            <div class="skills-grid">
+                                <div class="skill-category">
+                                    <h4>Frontend Development</h4>
+                                    <div class="skill-tags">
+                                        <span class="skill-tag">HTML5</span>
+                                        <span class="skill-tag">CSS3</span>
+                                        <span class="skill-tag">JavaScript (ES6+)</span>
+                                        <span class="skill-tag">Bootstrap</span>
+                                        <span class="skill-tag">Responsive Design</span>
+                                    </div>
+                                </div>
+                                <div class="skill-category">
+                                    <h4>Languages & Database</h4>
+                                    <div class="skill-tags">
+                                        <span class="skill-tag">Python</span>
+                                        <span class="skill-tag">Java</span>
+                                        <span class="skill-tag">C</span>
+                                        <span class="skill-tag">SQL</span>
+                                        <span class="skill-tag">MySQL</span>
+                                    </div>
+                                </div>
+                                <div class="skill-category">
+                                    <h4>Tools & Platforms</h4>
+                                    <div class="skill-tags">
+                                        <span class="skill-tag">Git</span>
+                                        <span class="skill-tag">GitHub</span>
+                                        <span class="skill-tag">VS Code</span>
+                                        <span class="skill-tag">Figma</span>
+                                        <span class="skill-tag">Netlify</span>
+                                        <span class="skill-tag">Vercel</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <span class="section-subtitle">CONTACT</span>
+                        <h2 class="section-title">Let's create something together.</h2>
+                        <p class="contact-desc">
+                            Have an exciting project or internship opportunity? Drop me a message, and let's discuss how we can work together.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>Call Me</span>
+                                    <a href="tel:+916380948384">+91 63809 48384</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>Email Me</span>
+                                    <a href="mailto:mageshvenkat333@gmail.com">mageshvenkat333@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>Location</span>
+                                    <p>Coimbatore, Tamil Nadu, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                        </form>
+                        <div class="form-message" id="formStatus"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Magesh Venkat. All Rights Reserved. Built with performance in mind.</p>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com/in/magesh-venkat" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/in/magesh-venkat" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="app.js"></script>
+</body>
+</html>
